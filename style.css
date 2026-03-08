@@ -1,0 +1,101 @@
+body{
+
+margin:0;
+font-family:Arial;
+
+}
+
+/* Sidebar */
+
+.sidebar{
+
+width:250px;
+height:100vh;
+background:#412d8b;
+position:fixed;
+padding:20px;
+color:white;
+
+}
+
+.sidebar h2{
+
+margin-bottom:40px;
+
+}
+
+.sidebar a{
+
+display:block;
+color:white;
+text-decoration:none;
+margin:15px 0;
+font-size:18px;
+
+}
+
+.sidebar a:hover{
+
+background:white;
+color:#492d8b;
+padding:5px;
+
+}
+
+/* Main Content */
+
+.content{
+
+margin-left:270px;
+padding:40px;
+
+}
+
+section{
+
+margin-bottom:80px;
+
+}
+
+h1{
+
+color:#2f2d8b;
+
+}
+
+/* Cards */
+
+.card{
+
+background:#f4f4f4;
+padding:20px;
+margin:15px 0;
+border-radius:8px;
+
+}
+
+/* Skills */
+
+.skills{
+
+display:flex;
+gap:10px;
+
+}
+
+.skill{
+
+background:#8b2d3b;
+color:white;
+padding:10px;
+border-radius:5px;
+
+}
+.profile{
+width:150px;
+height: 150px;
+border-radius:50%;
+object-fit: cover;
+display:block;
+margin:0 auto 15px auto;
+}
